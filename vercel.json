@@ -1,7 +1,5 @@
 {
-  "version": 2,
-  "public": true,
-  "rewrites": [
+ "rewrites": [
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
